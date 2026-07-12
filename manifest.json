@@ -1,0 +1,25 @@
+{
+  "name": "hellotaanya",
+  "short_name": "hellotaanya",
+  "description": "hellotaanya Puzzle Game",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a0b1c",
+  "theme_color": "#1a0b1c",
+  "orientation": "portrait",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "./assets/images/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/images/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
