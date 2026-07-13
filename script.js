@@ -46,7 +46,7 @@ if (currentVersion !== APP_VERSION) {
 }
 
 const STORAGE_KEY = 'puzzle_players';
-const TOTAL_STAGES = 7;
+const TOTAL_STAGES = 41;
 
 const getGridSizeForLevel = (level) => {
     if (level <= 10) return 6;
