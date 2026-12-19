@@ -1002,6 +1002,8 @@ const Game = {
                 const assetIndex = (completedLevel - 1) % ASSETS.length;
                 State.currentCompletedImage = ASSETS[assetIndex];
 
+
+                
                 if (completedLevel === TOTAL_STAGES) {
                     UI.screens.game.classList.add('hidden');
                     if (typeof Celebration !== 'undefined') {
